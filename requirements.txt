@@ -1,0 +1,4 @@
+pandas>=2.0
+numpy>=1.24
+yfinance>=0.2.40   # only required for load_from_yfinance() on a machine with internet access
+pytest>=7.0        # only required to run tests/ via pytest instead of run_tests_standalone.py
